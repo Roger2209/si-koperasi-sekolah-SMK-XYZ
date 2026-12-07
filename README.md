@@ -1,4 +1,4 @@
-Sistem ini dikembangkan untuk memenuhi tugas UAS MK E-Bussines System
+Sistem ini dikembangkan untuk memenuhi tugas UAS MK E-Business System
 Nama : Roger Tarumingi
 NIM : 23208034
 
